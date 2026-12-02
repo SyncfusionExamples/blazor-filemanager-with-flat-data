@@ -44,7 +44,7 @@ The sample showcases how common file management operations such as reading folde
 **Visual Studio Code**
 
 1. Open the repository folder in Visual Studio Code.
-2. Open a terminal and navigate to the project directory.
+2. Open a terminal and navigate to the project directory where the `blazor-filemanager-with-flat-data.csproj` file is located.
 3. Restore the required packages:
 
 ```bash

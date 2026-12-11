@@ -7,8 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Syncfusion.Blazor.FileManager" Version="35.1.41" />
-    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.1.41" />
+    <PackageReference Include="Syncfusion.Blazor.FileManager" Version="35.2.17" />
+    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.17" />
   </ItemGroup>
 
 </Project>
